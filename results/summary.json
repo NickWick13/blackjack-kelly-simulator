@@ -1,0 +1,48 @@
+{
+  "n_hands_simulated": 500000,
+  "hands_per_sec": 319832.4,
+  "rules": "6-deck, S17, DAS, 75% penetration",
+  "overall_house_edge_pct": -0.371,
+  "highlight_true_count": 4,
+  "highlight_edge_pct": 1.547,
+  "bankroll_units": 500.0,
+  "kelly_multiplier": 0.5,
+  "bet_spread": "1-12 units",
+  "n_trajectories": 10000,
+  "horizon_hands": 20000,
+  "risk_of_ruin_pct": 3.03,
+  "confidence_by_level": {
+    "50%": {
+      "hands": 88,
+      "hours": 1.1
+    },
+    "55%": {
+      "hands": null,
+      "hours": null
+    },
+    "60%": {
+      "hands": null,
+      "hours": null
+    },
+    "70%": {
+      "hands": null,
+      "hours": null
+    },
+    "80%": {
+      "hands": null,
+      "hours": null
+    },
+    "90%": {
+      "hands": null,
+      "hours": null
+    }
+  },
+  "hands_per_hour_assumed": 80.0,
+  "ror_vs_bankroll": {
+    "125.0": 57.84,
+    "250.0": 22.12,
+    "500.0": 3.2,
+    "1000.0": 0.64,
+    "2000.0": 0.0
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# Raw per-hand results are large and fully regenerable; keep the derived
+# CSVs, plots, and summary.json that the README embeds.
+results/hand_results.parquet
+.DS_Store
+.claude/
