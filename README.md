@@ -2,14 +2,7 @@
 
 A from-scratch Monte Carlo engine that plays out millions of hands of blackjack against a depleting shoe under Hi-Lo card counting, measures how player edge depends on the true count, and turns that into a Kelly-optimal bet ramp with a quantified risk of ruin.
 
-Built as a quant-flavored portfolio project: the interesting part isn't blackjack, it's the pipeline — simulate → estimate edge/variance → size bets via Kelly → stress-test the sizing with a block bootstrap. That pipeline (measure a conditional edge, size positions against it, quantify the probability of ruin) is the same shape used for sizing any risky, repeated bet.
-
-## CV bullet
-
-> **Blackjack Edge & Bankroll Simulator — Python · [GitHub]**
-> - Built a shoe-accurate Monte Carlo engine (full basic strategy incl. splits/doubles/dealer peek) simulating 5M+ hands/run at ~350K hands/sec under Hi-Lo counting, across configurable deck count, penetration, and rule sets
-> - Measured player edge as a linear function of true count (edge ≈ −0.60% + 0.50%/count, matching the standard advantage-play heuristic) and derived a Kelly-optimal bet ramp (1–12 unit spread); validated the engine against known rule-variant effects (H17 vs. S17, DAS on/off, deck count)
-> - Quantified risk of ruin via block-bootstrapped bankroll paths (10K trajectories) that preserve shoe-level count autocorrelation — **7.9% risk of ruin** on a 1,000-unit bankroll at half-Kelly, needing **~390 hours** of play just to reach 55% confidence of a positive outcome, illustrating how variance dominates edge over practically-relevant horizons
+The interesting part isn't blackjack, it's the pipeline: simulate → estimate edge and variance → size bets via Kelly → stress-test the sizing with a block bootstrap. Measuring a conditional edge, sizing positions against it and quantifying the probability of ruin is the same shape of problem as sizing any risky, repeated bet.
 
 ## Results
 
