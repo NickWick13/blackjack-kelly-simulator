@@ -1,5 +1,7 @@
 # Blackjack Edge & Bankroll Simulator
 
+[![CI](https://github.com/Seb-L-P/blackjack-kelly-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Seb-L-P/blackjack-kelly-simulator/actions/workflows/ci.yml)
+
 A from-scratch Monte Carlo engine that plays out millions of hands of blackjack against a depleting shoe under Hi-Lo card counting, measures how player edge depends on the true count, and turns that into a Kelly-optimal bet ramp with a quantified risk of ruin.
 
 The interesting part isn't blackjack, it's the pipeline: simulate → estimate edge and variance → size bets via Kelly → stress-test the sizing with a block bootstrap. Measuring a conditional edge, sizing positions against it and quantifying the probability of ruin is the same shape of problem as sizing any risky, repeated bet.
